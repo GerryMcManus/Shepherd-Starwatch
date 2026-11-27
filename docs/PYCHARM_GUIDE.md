@@ -1,18 +1,20 @@
 # PyCharm setup and your first training exercise
 
-This guide uses the project's current location:
-
-```text
-.
-```
-
-Python, Git, the project's `.venv`, and its required libraries are already installed on this Mac. The large astronomy dataset is not needed for this exercise. PyCharm itself has not been installed or configured by the setup scripts.
+All commands and file paths in this guide are relative to the `satellite-trail-id` repository root. Install Python 3.11 or newer, Git, and PyCharm if needed. The large astronomy dataset is not needed for this exercise.
 
 ## 1. Open the project
 
-Install [PyCharm](https://www.jetbrains.com/pycharm/download/) if needed. Open PyCharm, choose **Open**, and select the folder above. Open the existing folder rather than creating a new project around it.
+Install [PyCharm](https://www.jetbrains.com/pycharm/download/) if needed. Open PyCharm, choose **Open**, and select the `satellite-trail-id` repository folder. Open the existing folder rather than creating a new project around it.
 
-In Finder, **Command + Shift + G** lets you paste a folder path. In a file chooser you can also use it to navigate to the project.
+On a fresh checkout, open PyCharm's Terminal tool window at the repository root and create the environment:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[dev]'
+```
+
+Skip creation and installation if this checkout already has a working environment.
 
 ## 2. Select the existing Python environment
 
@@ -21,10 +23,10 @@ Use the Python Interpreter selector in the status bar, or search Settings for **
 Select an existing local interpreter. If it isn't listed, use **Add Interpreter** / **Add Local Interpreter** / **Custom**, then browse to:
 
 ```text
-./.venv/bin/python
+.venv/bin/python
 ```
 
-Choose the existing environment, rather than replacing it. This is where PyTorch and the other libraries are installed. An interpreter is the Python executable that runs your program; the environment supplies its installed packages.
+Browse from the repository folder to this executable and choose that existing environment. On Windows, use `.venv\Scripts\python.exe`; the terminal examples here use a macOS/Linux shell. An interpreter is the Python executable that runs your program; the environment supplies its installed packages.
 
 If imports appear unresolved, confirm this path before installing anything else. See [JetBrains' interpreter instructions](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html).
 
@@ -33,7 +35,6 @@ If imports appear unresolved, confirm this path before installing anything else.
 Open the **Terminal** tool window. Ensure it is in the project folder, then run:
 
 ```sh
-cd .
 source .venv/bin/activate
 python scripts/check_environment.py
 ```
@@ -52,7 +53,7 @@ Choose **Run → Edit Configurations**, click **+**, and select **Python**.
 | Target type | **Module name**, rather than Script path |
 | Module name | `trail_id.exercise` |
 | Parameters | `--steps 20 --output runs/lesson-20` |
-| Working directory | `.` |
+| Working directory | `$PROJECT_DIR$` (the repository root) |
 | Python interpreter | The existing project `.venv/bin/python` |
 
 Click **Apply**, then **OK**. Use the green Run button with this configuration selected. You don't need to activate the terminal environment for the IDE's Run button when the configuration already points at the correct interpreter.

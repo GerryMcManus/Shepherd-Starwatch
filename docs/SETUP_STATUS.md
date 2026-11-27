@@ -17,7 +17,7 @@ Prepared on November 27, 2026.
 
 ## Your next session
 
-Open `.` in PyCharm and follow [the PyCharm walkthrough](PYCHARM_GUIDE.md). Select the existing `.venv/bin/python`. The previous location remains a compatibility link so existing installed commands continue working.
+Open the `satellite-trail-id` repository folder in PyCharm and follow [the PyCharm walkthrough](PYCHARM_GUIDE.md). Select `.venv/bin/python` within the repository. On a fresh checkout, create the environment and install dependencies first using the README instructions.
 
 Alternatively, from PyCharm's terminal in the repository folder:
 

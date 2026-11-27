@@ -21,7 +21,7 @@ Do not install CUDA on a Mac. The exercise defaults to CPU and can use Apple MPS
 
 ## Start here
 
-**Using PyCharm:** follow the [PyCharm setup and first-exercise walkthrough](docs/PYCHARM_GUIDE.md). On the Mac where this was prepared, open `.` and select its existing `.venv/bin/python`. The environment and required libraries are already installed. The guide includes Run/Debug configurations, code explanations, and debugger exercises.
+**Using PyCharm:** follow the [PyCharm setup and first-exercise walkthrough](docs/PYCHARM_GUIDE.md). Open the `satellite-trail-id` repository folder and select its `.venv/bin/python`. Create the environment and install dependencies first if this is a fresh checkout. The guide includes Run/Debug configurations, code explanations, and debugger exercises.
 
 The terminal commands below also work in PyCharm's integrated terminal. They are useful if you set up a fresh checkout on another machine.
 
