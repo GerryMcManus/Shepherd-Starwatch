@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-trail-id"
+version = "0.1.0"
+description = "Learning PyTorch trail segmentation, followed by satellite orbital matching"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5,<3", "numpy>=1.26,<3", "Pillow>=10,<13", "matplotlib>=3.8,<4", "astropy>=6,<9", "certifi>=2024.2.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+notebooks = ["jupyterlab>=4,<5", "ipykernel>=6,<8"]
+
+[project.scripts]
+trail-exercise = "trail_id.exercise:main"
+trail-inspect = "trail_id.inspect_data:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
