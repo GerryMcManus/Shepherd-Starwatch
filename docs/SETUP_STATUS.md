@@ -13,7 +13,7 @@ Prepared on November 27, 2026.
 - Downloaded the approximately 1 MB ASTA application catalog into `data/raw/asta/`.
 - The approximately 18 GB image archive has not been downloaded or extracted.
 - JupyterLab has not been installed; it is optional.
-- No GitHub repository or remote was created.
+- After initial setup, a private GitHub repository was created and configured as the `origin` remote.
 
 ## Your next session
 

@@ -110,7 +110,7 @@ runs/                         Ignored figures, logs, and weights
 
 ## Git and sharing
 
-This is a local Git repository. A GitHub repository has not been created or published. Keep data, checkpoints, credentials, and the virtual environment out of Git. Add a remote when you are ready to share it. No public license for your original code has been selected yet.
+The project is backed up to a private GitHub repository through the `origin` remote. Keep data, checkpoints, credentials, local IDE settings, and the virtual environment out of Git. Check the README and repository contents before changing visibility. No public license for the original code has been selected yet.
 
 ## Sources and attribution
 
