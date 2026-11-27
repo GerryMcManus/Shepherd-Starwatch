@@ -17,7 +17,9 @@ Prepared on November 27, 2026.
 
 ## Your next session
 
-From the repository folder:
+Open `.` in PyCharm and follow [the PyCharm walkthrough](PYCHARM_GUIDE.md). Select the existing `.venv/bin/python`. The previous location remains a compatibility link so existing installed commands continue working.
+
+Alternatively, from PyCharm's terminal in the repository folder:
 
 ```sh
 source .venv/bin/activate

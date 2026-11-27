@@ -2,6 +2,8 @@
 
 The aim is to learn how training works, not just execute a script. There is no need to understand the full U-Net before running the first exercise.
 
+For your preferred editor, begin with [the PyCharm walkthrough](PYCHARM_GUIDE.md). It uses the current project location, the existing environment, and saved Run/Debug configurations for the same exercises below.
+
 ## Session 1: run and inspect (1–2 hours)
 
 1. Read the README setup section and check the environment.

@@ -21,6 +21,10 @@ Do not install CUDA on a Mac. The exercise defaults to CPU and can use Apple MPS
 
 ## Start here
 
+**Using PyCharm:** follow the [PyCharm setup and first-exercise walkthrough](docs/PYCHARM_GUIDE.md). On the Mac where this was prepared, open `.` and select its existing `.venv/bin/python`. The environment and required libraries are already installed. The guide includes Run/Debug configurations, code explanations, and debugger exercises.
+
+The terminal commands below also work in PyCharm's integrated terminal. They are useful if you set up a fresh checkout on another machine.
+
 Open a terminal in this repository. If the local `.venv` already exists, skip its creation.
 
 ```sh
@@ -98,6 +102,7 @@ src/trail_id/inspect_data.py   Inspect real PNG image/mask pairs
 scripts/download_data.py      Explicit small/large dataset downloads
 scripts/check_environment.py  Package versions and device availability
 docs/LEARNING.md               Your first sessions and PyTorch concepts
+docs/PYCHARM_GUIDE.md          PyCharm setup, running, and debugger walkthrough
 tests/                        Starter verification
 data/                         Ignored downloaded/extracted files
 runs/                         Ignored figures, logs, and weights
